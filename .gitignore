@@ -1,0 +1,15 @@
+# API keys / env files
+.env
+.env.local
+.env.production
+.env.development
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Build files
+dist/
+build/
